@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c2530"/><stop offset="1" stop-color="#6b8794"/></linearGradient></defs>
+<rect width="800" height="860" rx="42" fill="url(#g)"/><circle cx="650" cy="140" r="110" fill="#d9ff3f" opacity=".16"/>
+<text x="52" y="92" fill="white" opacity=".7" font-family="Arial" font-size="22" font-weight="700">NOVA / OBJECT 05</text>
+<g transform="translate(130 180)">
+<rect x="70" y="80" width="430" height="330" rx="55" fill="#111" opacity=".92"/>
+<rect x="105" y="115" width="360" height="260" rx="35" fill="#262626"/>
+<circle cx="285" cy="245" r="65" fill="#d9ff3f" opacity=".8"/>
+<circle cx="285" cy="245" r="28" fill="#111"/>
+</g>
+<text x="52" y="775" fill="white" font-family="Arial" font-size="42" font-weight="800">Air Mini Power Bank</text>
+</svg>
